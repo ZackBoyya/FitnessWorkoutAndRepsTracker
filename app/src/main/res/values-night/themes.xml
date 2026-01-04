@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.FitnessWorkoutRepsTracker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#2D62ED</item>
+        <item name="colorPrimaryVariant">#1A45B8</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="android:statusBarColor">#F8F9FA</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <item name="android:windowBackground">#F8F9FA</item>
+    </style>
+
+    <style name="Theme.FitnessWorkoutRepsTracker" parent="Base.Theme.FitnessWorkoutRepsTracker" />
+
+    <style name="ShapeAppearance.App.MediumComponent" parent="ShapeAppearance.MaterialComponents.MediumComponent">
+        <item name="cornerSize">12dp</item>
+    </style>
+</resources>
